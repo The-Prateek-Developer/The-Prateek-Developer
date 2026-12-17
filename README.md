@@ -39,7 +39,7 @@
 # ██╔═══╝ ██╔══██╗██╔══██║   ██║   ██╔══╝  ██╔══╝  ██╔═██╗
 # ██║     ██║  ██║██║  ██║   ██║   ███████╗███████╗██║  ██╗
 
-#PORTOLFIO : https://the-prateek-developer.github.io/portoflio/
+PORTOLFIO : https://portoflio-xi-bice.vercel.app
 
 class PrateekMishra:
     def __init__(self):
